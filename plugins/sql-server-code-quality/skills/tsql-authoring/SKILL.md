@@ -32,6 +32,7 @@ Do not invent schema or workload details. If missing context matters, state the 
 
 - Do not claim an index seek, lower reads, plan reuse, or better performance from syntax alone. Ask for or inspect the actual plan, representative parameters/data, and relevant measurements when available.
 - Do not add hints, indexes, query rewrites, or isolation changes without connecting them to evidence and workload requirements.
+- Use comments in code to explain exceptions to standards and best practices, as a marker of intent. For example, explain why a specific hint is used. 
 - Distinguish semantic defects from readability preferences and possible performance concerns.
 - Avoid replacing one folklore rule with another. `DISTINCT`, `COUNT`, CTEs, temp tables, cursors, `MERGE`, and dynamic SQL each need to be evaluated in context.
 
