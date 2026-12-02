@@ -1,5 +1,6 @@
 # Related reading and attribution
 
+## Aaron Bertrand
 This skill's guidance is based on Aaron Bertrand's *Bad Habits and Best Practices* series, collected at [SQLBlog.org](https://sqlblog.org/bad-habits). The links below are his original writings used to create this skill. 
 
 - [#tsql2sday #200: The WRONG JOIN](https://sqlblog.org/2026/07/14/tsql2sday-200-the-wrong-join) — join readability and a useful distinction between a readability preference and semantic error.
@@ -13,4 +14,9 @@ This skill's guidance is based on Aaron Bertrand's *Bad Habits and Best Practice
 - [Dynamic SQL](https://sqlblog.org/dynamic-sql) — identify when dynamic SQL is appropriate and how to protect it.
 - [Counting More Efficiently](https://www.red-gate.com/simple-talk/databases/sql-server/t-sql-programming-sql-server/counting-more-efficiently/) — avoid guessing at query cost from a short expression; examine access paths and scale.
 
-Current SQL Server behavior takes precedence over dated posts. Consult the target version's official Microsoft Learn pages for [`MERGE`](https://learn.microsoft.com/en-us/sql/t-sql/statements/merge-transact-sql), [table hints](https://learn.microsoft.com/en-us/sql/t-sql/queries/hints-transact-sql-table), [date range semantics](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/between-transact-sql), and [`sp_executesql`](https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-executesql-transact-sql).
+
+## Microsoft
+- [`MERGE`](https://learn.microsoft.com/en-us/sql/t-sql/statements/merge-transact-sql)
+- [table hints](https://learn.microsoft.com/en-us/sql/t-sql/queries/hints-transact-sql-table)
+- [date range semantics](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/between-transact-sql)
+- [`sp_executesql`](https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-executesql-transact-sql).
