@@ -1,0 +1,20 @@
+{
+  "name": "sql-server-code-quality",
+  "displayName": "SQL Server Code Quality",
+  "version": "0.1.0",
+  "description": "Write and review correct, safe, maintainable T-SQL for Microsoft SQL Server.",
+  "author": {
+    "name": "Andy Mallon"
+  },
+  "homepage": "https://am2.co/",
+  "repository": "https://github.com/amtwo/skills-library",
+  "license": "BSD-3-Clause",
+  "keywords": [
+    "sql-server",
+    "tsql",
+    "database",
+    "code-quality"
+  ],
+  "category": "developer-tools",
+  "skills": "./skills/"
+}
