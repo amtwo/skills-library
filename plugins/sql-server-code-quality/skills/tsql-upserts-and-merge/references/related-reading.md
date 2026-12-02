@@ -1,4 +1,4 @@
-# Related reading and attribution
+# Related reading
 
 ## Aaron Bertrand
 
