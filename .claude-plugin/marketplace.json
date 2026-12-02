@@ -1,6 +1,6 @@
 {
   "name": "andy-skills",
-  "description": "Reusable plugins for prose writing and WordPress-to-Hugo migrations.",
+  "description": "Reusable plugins for prose writing, WordPress-to-Hugo migrations, and SQL Server T-SQL code quality.",
   "owner": {
     "name": "Andy Mallon",
     "url": "https://github.com/amtwo"
