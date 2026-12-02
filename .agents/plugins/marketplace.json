@@ -1,0 +1,33 @@
+{
+  "name": "andy-skills",
+  "interface": {
+    "displayName": "Andy’s Skills"
+  },
+  "plugins": [
+    {
+      "name": "prose-writing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amtwo/skills-library.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "wp-to-hugo-migration",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/amtwo/skills-library.git",
+        "path": "./plugins/wp-to-hugo-migration"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "wp-to-hugo-migration",
+  "version": "0.1.0",
+  "description": "Skills and runbooks for planning, cleaning up, and launching a WordPress-to-Hugo migration.",
+  "author": {
+    "name": "Andy Mallon",
+    "url": "https://am2.co/"
+  }
+}

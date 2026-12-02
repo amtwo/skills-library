@@ -1,4 +1,9 @@
-# Writing Framework: Clear, Concise, Complete, and Correct
+---
+name: clear-concise-technical-writing
+description: Apply the clear, concise, complete, and correct framework to technical writing without sacrificing information readers need to act safely.
+---
+
+# Clear, Concise, Complete, and Correct
 <!-- 
 Originally written by Andy Mallon, assisted by ChatGPT/Codex.
 This agents.md file is free for anyone to use, but was written by me for me.
