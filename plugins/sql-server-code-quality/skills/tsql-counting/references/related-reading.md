@@ -1,6 +1,6 @@
 # Related reading
 
-This skill is independently written and informed in part by Aaron Bertrand's *Bad Habits and Best Practices* material. Aaron and SQLBlog.org are the sources for the linked articles; inclusion does not imply endorsement.
+This skill's guidance is based on Aaron Bertrand's *Bad Habits and Best Practices* series, collected at [SQLBlog.org](https://sqlblog.org/bad-habits). The links below are his original writings used to create this skill. 
 
 - Aaron Bertrand, [Counting More Efficiently](https://sqlblog.org/2023/12/20/counting-more-efficiently).
 - [Microsoft Learn: COUNT](https://learn.microsoft.com/en-us/sql/t-sql/functions/count-transact-sql).
