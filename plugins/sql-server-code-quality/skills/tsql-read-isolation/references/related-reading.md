@@ -1,6 +1,6 @@
 # Related reading
 
-This skill is independently written and informed in part by Aaron Bertrand's *Bad Habits and Best Practices* material. Aaron and SQLBlog.org are the sources for the linked articles; inclusion does not imply endorsement.
+This skill's guidance is based on Aaron Bertrand's *Bad Habits and Best Practices* series, collected at [SQLBlog.org](https://sqlblog.org/bad-habits). The links below are his original writings used to create this skill. 
 
 - Aaron Bertrand, [NOLOCK](https://sqlblog.org/nolock) (topic collection).
 - Aaron Bertrand, [Dirty Reads: Permanent Damage](https://sqlblog.org/2026/08/24/dirty-reads-permanent-damage).
