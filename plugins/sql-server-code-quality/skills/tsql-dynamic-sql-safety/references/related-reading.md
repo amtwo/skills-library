@@ -1,6 +1,6 @@
 # Related reading
 
-This skill is independently written and informed in part by Aaron Bertrand's *Bad Habits and Best Practices* material. Aaron and SQLBlog.org are the sources for the linked articles; inclusion does not imply endorsement.
+This skill's guidance is based on Aaron Bertrand's *Bad Habits and Best Practices* series, collected at [SQLBlog.org](https://sqlblog.org/bad-habits). The links below are his original writings used to create this skill. 
 
 - Aaron Bertrand, [Dynamic SQL](https://sqlblog.org/dynamic-sql) (topic collection).
 - Aaron Bertrand, [Protecting Yourself from SQL Injection in SQL Server, Part 1](https://www.mssqltips.com/sqlservertip/3637/protecting-yourself-from-sql-injection-in-sql-server-part-1/).
