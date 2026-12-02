@@ -1,7 +1,7 @@
 # Related reading and attribution
 
 ## Aaron Bertrand
-This skill's guidance is based on Aaron Bertrand's *Bad Habits and Best Practices* series, collected at [SQLBlog.org](https://sqlblog.org/bad-habits). The links below are his original writings used to create this skill. 
+This skill's guidance is based on Aaron Bertrand's *Bad Habits and Best Practices* series, collected at [SQLBlog.org](https://sqlblog.org/bad-habits). The links below are his original writings used to create this skill.
 
 - [#tsql2sday #200: The WRONG JOIN](https://sqlblog.org/2026/07/14/tsql2sday-200-the-wrong-join) — join readability and a useful distinction between a readability preference and semantic error.
 - [Don't Use DISTINCT as a SQL Join Fixer – Use EXISTS Instead](https://www.red-gate.com/simple-talk/databases/sql-server/t-sql-programming-sql-server/dont-use-distinct-as-a-join-fixer/) — verify cardinality before using `DISTINCT` to hide duplicated rows.
