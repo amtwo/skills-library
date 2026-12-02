@@ -1,4 +1,4 @@
-# Andy’s Skills Marketplace
+# Andy Mallon's skill library
 
 A small catalog of reusable AI skills for Codex, Claude Code, and Cursor. It currently contains three plugins: prose writing, WordPress-to-Hugo migration, and SQL Server T-SQL code quality.
 
@@ -48,9 +48,9 @@ Add the GitHub repository as a marketplace, then install a plugin:
 
 ```text
 /plugin marketplace add amtwo/skills-library
-/plugin install prose-writing@andy-skills
-/plugin install wp-to-hugo-migration@andy-skills
-/plugin install sql-server-code-quality@andy-skills
+/plugin install prose-writing@amtwo-skills
+/plugin install wp-to-hugo-migration@amtwo-skills
+/plugin install sql-server-code-quality@amtwo-skills
 ```
 
 The Claude Code catalog is `.claude-plugin/marketplace.json`.

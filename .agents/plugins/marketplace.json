@@ -1,7 +1,7 @@
 {
-  "name": "andy-skills",
+  "name": "amtwo-skills",
   "interface": {
-    "displayName": "Andy’s Skills"
+    "displayName": "Andy Mallon's skill library"
   },
   "plugins": [
     {
