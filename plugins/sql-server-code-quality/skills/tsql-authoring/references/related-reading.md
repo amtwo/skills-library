@@ -1,5 +1,6 @@
 # Related reading and attribution
 
+## Aaron Bertrand
 This skill's guidance is based on Aaron Bertrand's *Bad Habits and Best Practices* series, collected at [SQLBlog.org](https://sqlblog.org/bad-habits). The links below are his original writings used to create this skill. 
 
 - [Four SQL Server Syntax Rules I Always Follow](https://www.mssqltips.com/sqlservertip/6097/four-sql-server-syntax-rules-i-always-follow/) — explicitness, readability, and safe syntax habits.
@@ -13,4 +14,8 @@ This skill's guidance is based on Aaron Bertrand's *Bad Habits and Best Practice
 - [So, You Want to Use MERGE, Eh?](https://sqlblog.org/merge) — tradeoffs and further reading; do not treat the topic as a context-free style rule.
 - [Please Stop Using This UPSERT Anti-Pattern](https://sqlperformance.com/2020/09/locking/upsert-anti-pattern) — why an existence check followed by a write needs a concurrency strategy.
 
-For current syntax and engine behavior, prefer the target SQL Server version's official documentation. Useful starting points include Microsoft's documentation for [`sp_executesql`](https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-executesql-transact-sql), [table hints](https://learn.microsoft.com/en-us/sql/t-sql/queries/hints-transact-sql-table), and [`MERGE`](https://learn.microsoft.com/en-us/sql/t-sql/statements/merge-transact-sql).
+## Microsoft
+
+- [`sp_executesql`](https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-executesql-transact-sql)
+- [table hints](https://learn.microsoft.com/en-us/sql/t-sql/queries/hints-transact-sql-table)
+- [`MERGE`](https://learn.microsoft.com/en-us/sql/t-sql/statements/merge-transact-sql)
