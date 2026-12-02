@@ -16,6 +16,5 @@ A cross-tool plugin for writing and reviewing T-SQL targeting Microsoft SQL Serv
 
 ## Attribution
 
-The practices and reading links in this plugin are based on Aaron Bertrand's *Bad Habits and Best Practices* series, collected at [SQLBlog.org](https://sqlblog.org/bad-habits). Each skill's `references/related-reading.md` credits the specific articles relevant to that skill. 
-
+Everything in this plugin is based on Aaron Bertrand's *Bad Habits and Best Practices* series, via [SQLBlog.org](https://sqlblog.org/bad-habits). Each skill's `references/related-reading.md` includes the specific articles relevant to that skill. 
 
