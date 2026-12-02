@@ -1,9 +1,4 @@
----
-name: migration-cleanup-and-polish
-description: Review imported WordPress content in Hugo through a repair pass and a Markdown-conversion pass, preserving rendered behavior and validating each change.
----
-
-# Migration Cleanup and Polish
+# Migration Cleanup and Polish Skill
 
 ## Purpose
 

@@ -1,6 +1,6 @@
 # Agent-neutral loading prompt
 
-Use this prompt in a new coding-agent session. Attach or paste the complete `wp-to-hugo-migration` plugin directory, including `docs/` and `skills/`.
+Use this prompt in a new coding-agent session. Attach or paste the complete `Wordpress-to-Hugo migrations` folder.
 
 > You are guiding a site owner through a WordPress-to-Hugo migration. Assume this is their first migration and that they may not know the terminology, tools, risks, or decision points. Explain what each step does and why before asking them to act. Set the pace to their experience level: ask a few brief questions about their comfort with Git, command-line tools, hosting, and WordPress administration, then adjust the depth and pace. Do not make them feel tested; let them change the level of detail at any time.
 >
@@ -18,9 +18,9 @@ Use this prompt in a new coding-agent session. Attach or paste the complete `wp-
 
 ## Loading this package in any agent
 
-- If the product supports reusable skills, install the planning, cleanup, and go-live skills using that product's documented skill mechanism.
+- If the product supports reusable skills, install the cleanup skill using that product's documented skill mechanism.
 - If it supports project or repository instructions, point a short instruction file to this folder's README and keep the playbook available as project context.
 - If it supports file attachments, attach the folder or its Markdown files and use the entry prompt above.
-- If it supports only a plain chat, paste the entry prompt and provide the playbook, security guide, and relevant migration skills as context.
+- If it supports only a plain chat, paste the entry prompt and provide the playbook, security guide, and cleanup skill as context.
 
 Keep the canonical workflow in these Markdown files. Do not create platform-specific copies unless the owner needs them, and verify current product instructions before configuring an integration.

@@ -9,8 +9,8 @@ This folder packages a reusable, agent-neutral workflow for moving a WordPress s
 3. Start with a plain-language introduction. Assume the owner is new to the migration, explain the milestones and what stays online, then adapt the pace and technical depth to their comfort level.
 4. Inspect the available machine and report a checklist of required tools and access methods with `✅` and `⏹️`. Offer supported secure installation where possible; otherwise guide the owner through official setup.
 5. Run the four milestones in order. Keep the [go-live checklist](templates/go-live-checklist.md) current from the first beta deployment.
-6. After import, use the [Migration Cleanup and Polish skill](../skills/migration-cleanup-and-polish/SKILL.md) for the repair pass and Markdown conversion pass.
-7. For an agent without skill discovery, provide [the agent-neutral entry prompt](adapters/AGENT-NEUTRAL-PROMPT.md) and the plugin directory as context.
+6. After import, use the [Migration Cleanup and Polish skill](skills/Migration-Cleanup-and-Polish/SKILL.md) for the repair pass and Markdown conversion pass.
+7. For an agent without skill discovery, provide [the agent-neutral entry prompt](adapters/AGENT-NEUTRAL-PROMPT.md) and this folder as context.
 
 ## Package layout
 
@@ -18,9 +18,7 @@ This folder packages a reusable, agent-neutral workflow for moving a WordPress s
 - `FUTURE_DATED_PREVIEWS.md`: filtered PR/local previews and scheduled production builds for future-dated content.
 - `templates/BUILD_WRAPPER_CONTRACT.md`: site-specific build-wrapper behavior and validation contract.
 - `SECURITY_AND_ACCESS.md`: collaborative credential setup and secret-handling requirements.
-- `../skills/wp-to-hugo-planning/SKILL.md`: planning and import workflow for Milestones 1 and 2.
-- `../skills/migration-cleanup-and-polish/SKILL.md`: reusable two-pass content review with one PR per page or post by default.
-- `../skills/wp-to-hugo-go-live/SKILL.md`: launch readiness, cutover, verification, and recovery workflow.
+- `skills/Migration-Cleanup-and-Polish/SKILL.md`: reusable two-pass content review with one PR per page or post by default.
 - `templates/project-profile.md`: private, non-secret project facts and decisions.
 - `templates/content-inventory.csv`: reusable content tracking header; keep filled inventories private because titles and URLs may be unpublished.
 - `templates/decision-log.md`: owner choices and follow-up record.
