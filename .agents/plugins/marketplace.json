@@ -31,11 +31,11 @@
       "category": "Developer Tools"
     },
     {
-      "name": "sql-server-code-quality",
+      "name": "bad-habits",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/amtwo/skills-library.git",
-        "path": "./plugins/sql-server-code-quality"
+        "path": "./plugins/bad-habits"
       },
       "policy": {
         "installation": "AVAILABLE",

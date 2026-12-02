@@ -1,5 +1,5 @@
 {
-  "name": "sql-server-code-quality",
+  "name": "bad-habits",
   "displayName": "SQL Server Code Quality",
   "version": "0.1.0",
   "description": "Write and review correct, safe, maintainable T-SQL for Microsoft SQL Server.",

@@ -18,15 +18,15 @@ The [migration kit documentation](plugins/wp-to-hugo-migration/docs/README.md) i
 
 ### SQL Server Code Quality
 
-- [T-SQL Authoring](plugins/sql-server-code-quality/skills/tsql-authoring/SKILL.md) — write correct, safe, maintainable T-SQL for the target SQL Server version.
-- [T-SQL Code Review](plugins/sql-server-code-quality/skills/tsql-code-review/SKILL.md) — review queries and database code for correctness, safety, performance, and maintainability.
-- [T-SQL Upserts and MERGE](plugins/sql-server-code-quality/skills/tsql-upserts-and-merge/SKILL.md) — choose and verify safe insert-or-update patterns under concurrency.
-- [T-SQL Date and Range Queries](plugins/sql-server-code-quality/skills/tsql-date-and-range-queries/SKILL.md) — handle date/time boundaries and conversions.
-- [T-SQL Dynamic SQL Safety](plugins/sql-server-code-quality/skills/tsql-dynamic-sql-safety/SKILL.md) — parameterize values and protect dynamic identifiers.
-- [T-SQL Join Cardinality](plugins/sql-server-code-quality/skills/tsql-join-cardinality/SKILL.md) — reason about row counts and avoid hiding join errors with `DISTINCT`.
-- [T-SQL Read Isolation](plugins/sql-server-code-quality/skills/tsql-read-isolation/SKILL.md) — evaluate `NOLOCK`, dirty reads, and blocking tradeoffs.
-- [T-SQL NULL Semantics](plugins/sql-server-code-quality/skills/tsql-null-semantics/SKILL.md) — reason about NULL values, three-valued logic, and NULL-sensitive comparisons.
-- [T-SQL Counting](plugins/sql-server-code-quality/skills/tsql-counting/SKILL.md) — choose counting expressions that match the intended rows and NULL behavior.
+- [T-SQL Authoring](plugins/bad-habits/skills/tsql-authoring/SKILL.md) — write correct, safe, maintainable T-SQL for the target SQL Server version.
+- [T-SQL Code Review](plugins/bad-habits/skills/tsql-code-review/SKILL.md) — review queries and database code for correctness, safety, performance, and maintainability.
+- [T-SQL Upserts and MERGE](plugins/bad-habits/skills/tsql-upserts-and-merge/SKILL.md) — choose and verify safe insert-or-update patterns under concurrency.
+- [T-SQL Date and Range Queries](plugins/bad-habits/skills/tsql-date-and-range-queries/SKILL.md) — handle date/time boundaries and conversions.
+- [T-SQL Dynamic SQL Safety](plugins/bad-habits/skills/tsql-dynamic-sql-safety/SKILL.md) — parameterize values and protect dynamic identifiers.
+- [T-SQL Join Cardinality](plugins/bad-habits/skills/tsql-join-cardinality/SKILL.md) — reason about row counts and avoid hiding join errors with `DISTINCT`.
+- [T-SQL Read Isolation](plugins/bad-habits/skills/tsql-read-isolation/SKILL.md) — evaluate `NOLOCK`, dirty reads, and blocking tradeoffs.
+- [T-SQL NULL Semantics](plugins/bad-habits/skills/tsql-null-semantics/SKILL.md) — reason about NULL values, three-valued logic, and NULL-sensitive comparisons.
+- [T-SQL Counting](plugins/bad-habits/skills/tsql-counting/SKILL.md) — choose counting expressions that match the intended rows and NULL behavior.
 
 The SQL Server plugin includes focused checklists and per-skill reading links crediting Aaron Bertrand and his *Bad Habits and Best Practices* series.
 
@@ -50,7 +50,7 @@ Add the GitHub repository as a marketplace, then install a plugin:
 /plugin marketplace add amtwo/skills-library
 /plugin install prose-writing@amtwo-skills
 /plugin install wp-to-hugo-migration@amtwo-skills
-/plugin install sql-server-code-quality@amtwo-skills
+/plugin install bad-habits@amtwo-skills
 ```
 
 The Claude Code catalog is `.claude-plugin/marketplace.json`.

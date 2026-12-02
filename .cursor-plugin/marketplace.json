@@ -18,8 +18,8 @@
       "description": "Plan, clean up, and launch a WordPress-to-Hugo migration."
     },
     {
-      "name": "sql-server-code-quality",
-      "source": "./plugins/sql-server-code-quality",
+      "name": "bad-habits",
+      "source": "./plugins/bad-habits",
       "description": "Write and review correct, safe, maintainable T-SQL for Microsoft SQL Server."
     }
   ]
