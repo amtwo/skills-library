@@ -16,6 +16,7 @@ Thanks for helping improve this skills marketplace. Contributions should make a 
 3. Keep instructions portable across supported tools unless a behavior is genuinely tool-specific. Keep reusable reference files beside the skill and link to them from `SKILL.md`.
 4. Prefer concrete triggers, steps, constraints, and expected outcomes. Remove stale or speculative instructions.
 5. Update the root README and plugin documentation when the catalog or usage changes.
+6. When a skill is informed by another author's material, credit the author and source collection, then link the specific related works in that skill's references. Write original guidance; do not copy article prose or substantial code samples.
 
 ## Add or update a plugin
 

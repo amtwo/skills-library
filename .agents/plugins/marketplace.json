@@ -29,6 +29,19 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Developer Tools"
+    },
+    {
+      "name": "sql-server-code-quality",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/amtwo/skills-library.git",
+        "path": "./plugins/sql-server-code-quality"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
     }
   ]
 }

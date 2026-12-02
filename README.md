@@ -1,6 +1,6 @@
 # Andy’s Skills Marketplace
 
-A small catalog of reusable AI skills for Codex, Claude Code, and Cursor. It currently contains two plugins: a focused prose-writing plugin and a multi-skill WordPress-to-Hugo migration plugin.
+A small catalog of reusable AI skills for Codex, Claude Code, and Cursor. It currently contains three plugins: prose writing, WordPress-to-Hugo migration, and SQL Server T-SQL code quality.
 
 ## Plugins and skills
 
@@ -16,9 +16,23 @@ A small catalog of reusable AI skills for Codex, Claude Code, and Cursor. It cur
 
 The [migration kit documentation](plugins/wp-to-hugo-migration/docs/README.md) includes the longer playbook, templates, and optional inventory tool.
 
+### SQL Server Code Quality
+
+- [T-SQL Authoring](plugins/sql-server-code-quality/skills/tsql-authoring/SKILL.md) — write correct, safe, maintainable T-SQL for the target SQL Server version.
+- [T-SQL Code Review](plugins/sql-server-code-quality/skills/tsql-code-review/SKILL.md) — review queries and database code for correctness, safety, performance, and maintainability.
+
+The SQL Server plugin includes focused checklists and per-skill reading links crediting Aaron Bertrand and his *Bad Habits and Best Practices* series.
+
+### SQL Server Code Quality
+
+- [T-SQL Authoring](plugins/sql-server-code-quality/skills/tsql-authoring/SKILL.md) — write correct, safe, maintainable T-SQL for the target SQL Server version.
+- [T-SQL Code Review](plugins/sql-server-code-quality/skills/tsql-code-review/SKILL.md) — review queries and database code for correctness, safety, performance, and maintainability.
+
+The SQL Server plugin includes focused checklists and per-skill reading links crediting Aaron Bertrand and his *Bad Habits and Best Practices* series.
+
 ## Install in Codex
 
-Add this repository as a plugin marketplace, then install **Prose Writing** or **WP to Hugo Migration** from the Plugins Directory. The Codex marketplace catalog is `.agents/plugins/marketplace.json`; its entries point to this GitHub repository.
+Add this repository as a plugin marketplace, then install **Prose Writing**, **WP to Hugo Migration**, or **SQL Server Code Quality** from the Plugins Directory. The Codex marketplace catalog is `.agents/plugins/marketplace.json`; its entries point to this GitHub repository.
 
 For a hosted repository, add it with:
 
@@ -36,13 +50,14 @@ Add the GitHub repository as a marketplace, then install a plugin:
 /plugin marketplace add amtwo/skills-library
 /plugin install prose-writing@andy-skills
 /plugin install wp-to-hugo-migration@andy-skills
+/plugin install sql-server-code-quality@andy-skills
 ```
 
 The Claude Code catalog is `.claude-plugin/marketplace.json`.
 
 ## Install in Cursor
 
-Import this GitHub repository as a marketplace from Cursor's Customize page. Cursor reads `.cursor-plugin/marketplace.json` at the repository root and lists the Prose Writing and WP to Hugo Migration plugins.
+Import this GitHub repository as a marketplace from Cursor's Customize page. Cursor reads `.cursor-plugin/marketplace.json` at the repository root and lists the Prose Writing, WP to Hugo Migration, and SQL Server Code Quality plugins.
 
 ## Add a skill
 

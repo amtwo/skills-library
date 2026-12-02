@@ -1,0 +1,9 @@
+{
+  "name": "sql-server-code-quality",
+  "version": "0.1.0",
+  "description": "Write and review correct, safe, maintainable T-SQL for Microsoft SQL Server.",
+  "author": {
+    "name": "Andy Mallon",
+    "url": "https://am2.co/"
+  }
+}

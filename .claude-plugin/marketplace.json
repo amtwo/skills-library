@@ -15,6 +15,11 @@
       "name": "wp-to-hugo-migration",
       "source": "./plugins/wp-to-hugo-migration",
       "description": "Plan, clean up, and launch a WordPress-to-Hugo migration."
+    },
+    {
+      "name": "sql-server-code-quality",
+      "source": "./plugins/sql-server-code-quality",
+      "description": "Write and review high-quality T-SQL for Microsoft SQL Server."
     }
   ]
 }
