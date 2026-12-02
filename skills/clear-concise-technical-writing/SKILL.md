@@ -6,7 +6,7 @@ description: Apply the clear, concise, complete, and correct framework to techni
 # Clear, Concise, Complete, and Correct
 <!-- 
 Originally written by Andy Mallon, assisted by ChatGPT/Codex.
-This agents.md file is free for anyone to use, but was written by me for me.
+This framework is free for anyone to use, though it was originally written for my own work.
 -->
 ## Purpose
 

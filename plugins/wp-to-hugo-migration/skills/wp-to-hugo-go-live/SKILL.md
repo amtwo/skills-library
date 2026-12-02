@@ -5,7 +5,7 @@ description: Prepare and verify a WordPress-to-Hugo production cutover using exp
 
 # WordPress-to-Hugo Go-Live
 
-Use this skill when a migrated Hugo site is approaching production launch. Read the migration kit's `docs/MIGRATION_PLAYBOOK.md` and keep `docs/templates/go-live-checklist.md` current. Follow the target repository's own operating instructions; they take precedence.
+Use this skill when a migrated Hugo site is approaching production launch. From this skill's directory, read `../../docs/MIGRATION_PLAYBOOK.md` and keep `../../docs/templates/go-live-checklist.md` current. Follow the target repository's own operating instructions; they take precedence.
 
 ## Readiness
 

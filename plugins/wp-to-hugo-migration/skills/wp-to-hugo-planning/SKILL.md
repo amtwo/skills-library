@@ -5,7 +5,7 @@ description: Plan and start a WordPress-to-Hugo migration with a beta site, safe
 
 # Plan a WordPress-to-Hugo Migration
 
-Use this skill to begin a migration and guide its planning and import milestones. The detailed operational guidance and reusable templates are in the adjacent `docs/` directory. Read `docs/MIGRATION_PLAYBOOK.md`, `docs/SECURITY_AND_ACCESS.md`, and the target site's own instructions before making changes.
+Use this skill to begin a migration and guide its planning and import milestones. The detailed operational guidance and reusable templates are in the plugin's `docs/` directory. From this skill's directory, read `../../docs/MIGRATION_PLAYBOOK.md`, `../../docs/SECURITY_AND_ACCESS.md`, and the target site's own instructions before making changes.
 
 ## Work with the site owner
 
@@ -19,13 +19,13 @@ Use this skill to begin a migration and guide its planning and import milestones
 
 - Read repository instructions, contribution guidance, maintenance notes, and go-live requirements.
 - Record branch, commit, dirty worktree state, build/runtime versions, active hosts, and deployment identity. Preserve existing changes and distinguish existing failures from regressions.
-- Create a private project profile, content inventory, decision log, cleanup tracker, and living go-live checklist from the templates in `docs/templates/`.
+- Create a private project profile, content inventory, decision log, cleanup tracker, and living go-live checklist from the templates in `../../docs/templates/`.
 - Count all posts and pages intended to remain on the new site. Record owner-approved exclusions and reasons; do not silently omit content.
 - Keep filled inventories and source exports private. They can contain unpublished titles, URLs, personal data, or media paths.
 
 ## Plan and import
 
-Follow Milestones 1 and 2 in `docs/MIGRATION_PLAYBOOK.md`:
+Follow Milestones 1 and 2 in `../../docs/MIGRATION_PLAYBOOK.md`:
 
 - Establish a beta deployment and preview pipeline; verify the exact deployed commit and host. Treat previews as public unless access protection is tested.
 - Obtain a safe working copy of the source backup. Preserve originals. Never upload raw backups, private media, or personal data to an AI service.
