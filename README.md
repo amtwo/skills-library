@@ -1,10 +1,51 @@
-# AI Agent Memories & Rules
-A collection of general rules &amp; memories that I can feed to all my AI Agents
+# Andy’s Skills Marketplace
 
------
+A small catalog of reusable AI skills for Codex and Claude Code. It currently contains two plugins: a focused prose-writing plugin and a multi-skill WordPress-to-Hugo migration plugin.
 
-This is generally a dumping ground for agents.md files that are generally useful, or are an agentic adaptation of some standard, framework, process, etc.
+## Plugins and skills
 
-## Playbooks and skills
+### Prose Writing
 
-- [WordPress-to-Hugo migrations](Wordpress-to-Hugo%20migrations/README.md) — an agent-neutral migration kit with a four-milestone playbook, secure access setup, go-live checklist, and a two-pass content cleanup skill.
+- [Clear, Concise, Complete, and Correct](skills/clear-concise-technical-writing/SKILL.md) — a framework for useful technical writing that preserves necessary detail.
+
+### WP to Hugo Migration
+
+- [Planning](plugins/wp-to-hugo-migration/skills/wp-to-hugo-planning/SKILL.md) — plan the beta, backup, inventory, scope, and import.
+- [Migration Cleanup and Polish](plugins/wp-to-hugo-migration/skills/migration-cleanup-and-polish/SKILL.md) — repair imported content, then convert suitable HTML to Markdown.
+- [Go-Live](plugins/wp-to-hugo-migration/skills/wp-to-hugo-go-live/SKILL.md) — prepare, verify, and recover a production cutover.
+
+The [migration kit documentation](plugins/wp-to-hugo-migration/docs/README.md) includes the longer playbook, templates, and optional inventory tool.
+
+## Install in Codex
+
+Add this repository as a plugin marketplace, then install **Prose Writing** or **WP to Hugo Migration** from the Plugins Directory. The Codex marketplace catalog is `.agents/plugins/marketplace.json`; its entries point to this GitHub repository.
+
+For a hosted repository, add it with:
+
+```sh
+codex plugin marketplace add amtwo/skills-library
+```
+
+For local development, run `codex plugin marketplace add .` from the repository root.
+
+## Install in Claude Code
+
+Add the GitHub repository as a marketplace, then install either plugin:
+
+```text
+/plugin marketplace add amtwo/skills-library
+/plugin install prose-writing@andy-skills
+/plugin install wp-to-hugo-migration@andy-skills
+```
+
+The Claude Code catalog is `.claude-plugin/marketplace.json`.
+
+## Add a skill
+
+Create `skills/<skill-name>/SKILL.md` inside the appropriate plugin directory with YAML frontmatter containing a lowercase, hyphenated `name` and a concise `description`. Keep reusable supporting files inside that plugin and link to them from `SKILL.md`. Add the skill to this README. Keep tool-specific manifests in each plugin's `.codex-plugin/` and `.claude-plugin/` directories, and update both marketplace catalogs when adding a plugin.
+
+Before publishing changes, validate JSON syntax and skill frontmatter, then run `claude plugin validate .` when the Claude Code CLI is available. Check the Codex plugin from a local marketplace in the Codex Plugins Directory.
+
+## Contributing and support
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for skill and plugin conventions, validation steps, and pull request guidance. Read [SUPPORT.md](SUPPORT.md) for questions and bug reports, [SECURITY.md](SECURITY.md) for private vulnerability reporting, and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for participation expectations. User-facing changes are tracked in [CHANGELOG.md](CHANGELOG.md). This repository is distributed under the [BSD 3-Clause License](LICENSE).

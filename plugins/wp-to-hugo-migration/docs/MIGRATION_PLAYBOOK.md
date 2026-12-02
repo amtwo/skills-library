@@ -103,7 +103,7 @@ If the owner declines, lacks access, or an endpoint is unavailable, record that 
 
 ## Milestone 3 — Repair, review, and launch readiness
 
-Use [Migration Cleanup and Polish](skills/Migration-Cleanup-and-Polish/SKILL.md) Pass 1 only: repair broken or mangled output across every in-scope post and page. Ask the owner how many items to include in each batch and record the chosen size in the private [project profile](templates/project-profile.md) and [batch tracker](templates/cleanup-batch-tracker.csv) for both passes. Finish and verify Pass 1 before starting Milestone 4. Keep beta available throughout.
+Use [Migration Cleanup and Polish](../skills/migration-cleanup-and-polish/SKILL.md) Pass 1 only: repair broken or mangled output across every in-scope post and page. Ask the owner how many items to include in each batch and record the chosen size in the private [project profile](templates/project-profile.md) and [batch tracker](templates/cleanup-batch-tracker.csv) for both passes. Finish and verify Pass 1 before starting Milestone 4. Keep beta available throughout.
 
 Review pages in a browser at desktop and narrow sizes, with light and dark themes where available. If the owner chose a redesign, work with them in this milestone to select and implement the site's visual direction, then review representative templates before continuing through the content repair batches. Verify navigation, images, captions, code, embeds, downloads, search, forms, comments, feeds, canonical URLs, metadata, redirects, accessibility, and performance. Compare rendered behavior with the WordPress source where useful. A successful static build does not prove content equivalence.
 

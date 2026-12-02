@@ -1,0 +1,9 @@
+# Changelog
+
+Notable user-facing changes to the marketplace are recorded here.
+
+## Unreleased
+
+- Establish Codex and Claude Code marketplace catalogs.
+- Add the Prose Writing and WP to Hugo Migration plugins.
+- Add repository contribution, support, security, and conduct guidance.
