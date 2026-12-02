@@ -7,8 +7,9 @@
     {
       "name": "prose-writing",
       "source": {
-        "source": "url",
-        "url": "https://github.com/amtwo/skills-library.git"
+        "source": "git-subdir",
+        "url": "https://github.com/amtwo/skills-library.git",
+        "path": "./plugins/prose-writing"
       },
       "policy": {
         "installation": "AVAILABLE",

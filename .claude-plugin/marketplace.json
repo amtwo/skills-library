@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "prose-writing",
-      "source": "./",
+      "source": "./plugins/prose-writing",
       "description": "A practical framework for clear, concise, complete, and correct technical writing."
     },
     {

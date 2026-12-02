@@ -1,12 +1,12 @@
 # Andy’s Skills Marketplace
 
-A small catalog of reusable AI skills for Codex and Claude Code. It currently contains two plugins: a focused prose-writing plugin and a multi-skill WordPress-to-Hugo migration plugin.
+A small catalog of reusable AI skills for Codex, Claude Code, and Cursor. It currently contains two plugins: a focused prose-writing plugin and a multi-skill WordPress-to-Hugo migration plugin.
 
 ## Plugins and skills
 
 ### Prose Writing
 
-- [Clear, Concise, Complete, and Correct](skills/clear-concise-technical-writing/SKILL.md) — a framework for useful technical writing that preserves necessary detail.
+- [Clear, Concise, Complete, and Correct](plugins/prose-writing/skills/clear-concise-technical-writing/SKILL.md) — a framework for useful technical writing that preserves necessary detail.
 
 ### WP to Hugo Migration
 
@@ -30,7 +30,7 @@ For local development, run `codex plugin marketplace add .` from the repository 
 
 ## Install in Claude Code
 
-Add the GitHub repository as a marketplace, then install either plugin:
+Add the GitHub repository as a marketplace, then install a plugin:
 
 ```text
 /plugin marketplace add amtwo/skills-library
@@ -40,9 +40,13 @@ Add the GitHub repository as a marketplace, then install either plugin:
 
 The Claude Code catalog is `.claude-plugin/marketplace.json`.
 
+## Install in Cursor
+
+Import this GitHub repository as a marketplace from Cursor's Customize page. Cursor reads `.cursor-plugin/marketplace.json` at the repository root and lists the Prose Writing and WP to Hugo Migration plugins.
+
 ## Add a skill
 
-Create `skills/<skill-name>/SKILL.md` inside the appropriate plugin directory with YAML frontmatter containing a lowercase, hyphenated `name` and a concise `description`. Keep reusable supporting files inside that plugin and link to them from `SKILL.md`. Add the skill to this README. Keep tool-specific manifests in each plugin's `.codex-plugin/` and `.claude-plugin/` directories, and update both marketplace catalogs when adding a plugin.
+Create `skills/<skill-name>/SKILL.md` inside the appropriate plugin directory with YAML frontmatter containing a lowercase, hyphenated `name` and a concise `description`. Keep reusable supporting files inside that plugin and link to them from `SKILL.md`. Add the skill to this README. Keep tool-specific manifests in each plugin's `.codex-plugin/`, `.claude-plugin/`, and `.cursor-plugin/` directories, and update all marketplace catalogs when adding a plugin.
 
 Before publishing changes, validate JSON syntax and skill frontmatter, then run `claude plugin validate .` when the Claude Code CLI is available. Check the Codex plugin from a local marketplace in the Codex Plugins Directory.
 

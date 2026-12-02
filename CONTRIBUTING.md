@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping improve this skills marketplace. Contributions should make a skill more useful, accurate, safe, or easier to install and maintain across Codex and Claude Code.
+Thanks for helping improve this skills marketplace. Contributions should make a skill more useful, accurate, safe, or easier to install and maintain across Codex, Claude Code, and Cursor.
 
 ## Before you start
 
@@ -13,18 +13,20 @@ Thanks for helping improve this skills marketplace. Contributions should make a 
 
 1. Put the skill under the relevant plugin's `skills/<skill-name>/` directory.
 2. Name the directory and the YAML frontmatter `name` with the same lowercase, hyphenated identifier. Include a concise, accurate `description`.
-3. Keep instructions portable across both supported tools unless a behavior is genuinely tool-specific. Keep reusable reference files beside the skill and link to them from `SKILL.md`.
+3. Keep instructions portable across supported tools unless a behavior is genuinely tool-specific. Keep reusable reference files beside the skill and link to them from `SKILL.md`.
 4. Prefer concrete triggers, steps, constraints, and expected outcomes. Remove stale or speculative instructions.
 5. Update the root README and plugin documentation when the catalog or usage changes.
 
 ## Add or update a plugin
 
-Each plugin needs matching names in its Codex and Claude manifests. Add it to both marketplace catalogs:
+Each plugin needs matching names in its Codex, Claude Code, and Cursor manifests. Add it to all three marketplace catalogs:
 
 - `.codex-plugin/plugin.json` for Codex, with its `skills` path and listing metadata.
 - `.claude-plugin/plugin.json` for Claude Code.
+- `.cursor-plugin/plugin.json` for Cursor.
 - `.agents/plugins/marketplace.json` for the Codex marketplace.
 - `.claude-plugin/marketplace.json` for the Claude Code marketplace.
+- `.cursor-plugin/marketplace.json` for the Cursor marketplace.
 
 Keep skills and required supporting files inside the plugin directory so it can be installed independently. Update the install instructions and plugin/skill list in `README.md`.
 
@@ -37,6 +39,7 @@ From the repository root:
 3. Check relative Markdown links and run `git diff --check`.
 4. If installed, run `claude plugin validate .` for the Claude marketplace. For a plugin-specific check, run `claude plugin validate <plugin-directory>`.
 5. For Codex, add the repository as a local marketplace and inspect/install the changed plugin in the Plugins Directory when available.
+6. For Cursor, validate the Cursor plugin and marketplace JSON, then import the repository marketplace in Cursor when available.
 
 Report checks that could not be run and why. Do not claim a marketplace install was validated based only on valid JSON.
 

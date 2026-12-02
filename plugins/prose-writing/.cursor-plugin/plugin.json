@@ -1,0 +1,20 @@
+{
+  "name": "prose-writing",
+  "displayName": "Prose Writing",
+  "version": "0.1.0",
+  "description": "A practical framework for clear, concise, complete, and correct technical writing.",
+  "author": {
+    "name": "Andy Mallon"
+  },
+  "homepage": "https://am2.co/",
+  "repository": "https://github.com/amtwo/skills-library",
+  "license": "BSD-3-Clause",
+  "keywords": [
+    "technical-writing",
+    "prose",
+    "clarity",
+    "editing"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

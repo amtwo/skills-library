@@ -1,0 +1,21 @@
+{
+  "name": "andy-skills",
+  "owner": {
+    "name": "Andy Mallon"
+  },
+  "metadata": {
+    "description": "Reusable agent skills for technical writing and WordPress-to-Hugo migrations."
+  },
+  "plugins": [
+    {
+      "name": "prose-writing",
+      "source": "./plugins/prose-writing",
+      "description": "A practical framework for clear, concise, complete, and correct technical writing."
+    },
+    {
+      "name": "wp-to-hugo-migration",
+      "source": "./plugins/wp-to-hugo-migration",
+      "description": "Plan, clean up, and launch a WordPress-to-Hugo migration."
+    }
+  ]
+}
