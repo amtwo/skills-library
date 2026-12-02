@@ -16,6 +16,6 @@ A cross-tool plugin for writing and reviewing T-SQL targeting Microsoft SQL Serv
 
 ## Attribution
 
-The practices and reading links in this plugin are informed by Aaron Bertrand's *Bad Habits and Best Practices* series, collected at [SQLBlog.org](https://sqlblog.org/bad-habits). Each skill's `references/related-reading.md` credits the specific articles relevant to that skill. The upsert skill also credits and links to the [Microsoft SQL Server plugin's upsert skill](https://github.com/microsoft/microsoft-sql/tree/main/plugins/microsoft-sql/skills/t-sql-upserts-merge) as an additional source of ideas for concurrency-focused guidance and verification. This plugin's guidance and examples are independently written; it does not reproduce either source's article or skill text or code, and it does not imply either author's endorsement.
+The practices and reading links in this plugin are based on Aaron Bertrand's *Bad Habits and Best Practices* series, collected at [SQLBlog.org](https://sqlblog.org/bad-habits). Each skill's `references/related-reading.md` credits the specific articles relevant to that skill. 
 
-For version-sensitive details, check the relevant [Microsoft SQL Server documentation](https://learn.microsoft.com/en-us/sql/) and the target server's version, compatibility level, database options, and workload. A linked article is a starting point, not a substitute for checking current engine behavior.
+
