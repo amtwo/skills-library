@@ -45,3 +45,7 @@ The Claude Code catalog is `.claude-plugin/marketplace.json`.
 Create `skills/<skill-name>/SKILL.md` inside the appropriate plugin directory with YAML frontmatter containing a lowercase, hyphenated `name` and a concise `description`. Keep reusable supporting files inside that plugin and link to them from `SKILL.md`. Add the skill to this README. Keep tool-specific manifests in each plugin's `.codex-plugin/` and `.claude-plugin/` directories, and update both marketplace catalogs when adding a plugin.
 
 Before publishing changes, validate JSON syntax and skill frontmatter, then run `claude plugin validate .` when the Claude Code CLI is available. Check the Codex plugin from a local marketplace in the Codex Plugins Directory.
+
+## Contributing and support
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for skill and plugin conventions, validation steps, and pull request guidance. Read [SUPPORT.md](SUPPORT.md) for questions and bug reports, [SECURITY.md](SECURITY.md) for private vulnerability reporting, and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for participation expectations. User-facing changes are tracked in [CHANGELOG.md](CHANGELOG.md). This repository is distributed under the [BSD 3-Clause License](LICENSE).
