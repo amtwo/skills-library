@@ -1,6 +1,6 @@
 # Related reading and attribution
 
-This skill's guidance is informed by Aaron Bertrand's *Bad Habits and Best Practices* series, collected at [SQLBlog.org](https://sqlblog.org/bad-habits). The links below are Aaron's work; this skill is an independent summary and does not imply his endorsement.
+This skill's guidance is based on Aaron Bertrand's *Bad Habits and Best Practices* series, collected at [SQLBlog.org](https://sqlblog.org/bad-habits). The links below are his original writings used to create this skill. 
 
 - [Four SQL Server Syntax Rules I Always Follow](https://www.mssqltips.com/sqlservertip/6097/four-sql-server-syntax-rules-i-always-follow/) — explicitness, readability, and safe syntax habits.
 - [Bad Habits to Kick: SELECT * / Omitting the Column List](https://sqlblog.org/2009/10/10/bad-habits-to-kick-using-select-omitting-the-column-list) — explicit result and insert columns.
