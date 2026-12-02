@@ -6,7 +6,7 @@ A small catalog of reusable AI skills for Codex and Claude Code. It currently co
 
 ### Prose Writing
 
-- [Clear, Concise, Complete, and Correct](skills/clear-concise-technical-writing/SKILL.md) — a framework for useful technical writing that preserves necessary detail.
+- [Clear, Concise, Complete, and Correct](plugins/prose-writing/skills/clear-concise-technical-writing/SKILL.md) — a framework for useful technical writing that preserves necessary detail.
 
 ### WP to Hugo Migration
 
@@ -30,7 +30,7 @@ For local development, run `codex plugin marketplace add .` from the repository 
 
 ## Install in Claude Code
 
-Add the GitHub repository as a marketplace, then install either plugin:
+Add the GitHub repository as a marketplace, then install a plugin:
 
 ```text
 /plugin marketplace add amtwo/skills-library
