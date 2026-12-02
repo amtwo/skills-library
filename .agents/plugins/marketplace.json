@@ -29,6 +29,19 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Developer Tools"
+    },
+    {
+      "name": "bad-habits",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/amtwo/skills-library.git",
+        "path": "./plugins/bad-habits"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
     }
   ]
 }

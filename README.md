@@ -1,6 +1,6 @@
 # Andy Mallon's skill library
 
-A small catalog of reusable AI skills for Codex, Claude Code, and Cursor. It currently contains two plugins: a focused prose-writing plugin and a multi-skill WordPress-to-Hugo migration plugin.
+A small catalog of reusable AI skills for Codex, Claude Code, and Cursor. It currently contains three plugins: prose writing, WordPress-to-Hugo migration, and SQL Server T-SQL code quality.
 
 ## Plugins and skills
 
@@ -16,9 +16,23 @@ A small catalog of reusable AI skills for Codex, Claude Code, and Cursor. It cur
 
 The [migration kit documentation](plugins/wp-to-hugo-migration/docs/README.md) includes the longer playbook, templates, and optional inventory tool.
 
+### SQL Server Code Quality
+
+- [T-SQL Authoring](plugins/bad-habits/skills/tsql-authoring/SKILL.md) — write correct, safe, maintainable T-SQL for the target SQL Server version.
+- [T-SQL Code Review](plugins/bad-habits/skills/tsql-code-review/SKILL.md) — review queries and database code for correctness, safety, performance, and maintainability.
+- [T-SQL Upserts and MERGE](plugins/bad-habits/skills/tsql-upserts-and-merge/SKILL.md) — choose and verify safe insert-or-update patterns under concurrency.
+- [T-SQL Date and Range Queries](plugins/bad-habits/skills/tsql-date-and-range-queries/SKILL.md) — handle date/time boundaries and conversions.
+- [T-SQL Dynamic SQL Safety](plugins/bad-habits/skills/tsql-dynamic-sql-safety/SKILL.md) — parameterize values and protect dynamic identifiers.
+- [T-SQL Join Cardinality](plugins/bad-habits/skills/tsql-join-cardinality/SKILL.md) — reason about row counts and avoid hiding join errors with `DISTINCT`.
+- [T-SQL Read Isolation](plugins/bad-habits/skills/tsql-read-isolation/SKILL.md) — evaluate `NOLOCK`, dirty reads, and blocking tradeoffs.
+- [T-SQL NULL Semantics](plugins/bad-habits/skills/tsql-null-semantics/SKILL.md) — reason about NULL values, three-valued logic, and NULL-sensitive comparisons.
+- [T-SQL Counting](plugins/bad-habits/skills/tsql-counting/SKILL.md) — choose counting expressions that match the intended rows and NULL behavior.
+
+The SQL Server plugin includes focused checklists and per-skill reading links crediting Aaron Bertrand and his *Bad Habits and Best Practices* series.
+
 ## Install in Codex
 
-Add this repository as a plugin marketplace, then install **Prose Writing** or **WP to Hugo Migration** from the Plugins Directory. The Codex marketplace catalog is `.agents/plugins/marketplace.json`; its entries point to this GitHub repository.
+Add this repository as a plugin marketplace, then install **Prose Writing**, **WP to Hugo Migration**, or **SQL Server Code Quality** from the Plugins Directory. The Codex marketplace catalog is `.agents/plugins/marketplace.json`; its entries point to this GitHub repository.
 
 For a hosted repository, add it with:
 
@@ -36,13 +50,14 @@ Add the GitHub repository as a marketplace, then install a plugin:
 /plugin marketplace add amtwo/skills-library
 /plugin install prose-writing@amtwo-skills
 /plugin install wp-to-hugo-migration@amtwo-skills
+/plugin install bad-habits@amtwo-skills
 ```
 
 The Claude Code catalog is `.claude-plugin/marketplace.json`.
 
 ## Install in Cursor
 
-Import this GitHub repository as a marketplace from Cursor's Customize page. Cursor reads `.cursor-plugin/marketplace.json` at the repository root and lists the Prose Writing and WP to Hugo Migration plugins.
+Import this GitHub repository as a marketplace from Cursor's Customize page. Cursor reads `.cursor-plugin/marketplace.json` at the repository root and lists the Prose Writing, WP to Hugo Migration, and SQL Server Code Quality plugins.
 
 ## Add a skill
 

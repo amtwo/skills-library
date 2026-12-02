@@ -4,7 +4,7 @@
     "name": "Andy Mallon"
   },
   "metadata": {
-    "description": "Reusable agent skills for technical writing and WordPress-to-Hugo migrations."
+    "description": "Reusable agent skills for technical writing, WordPress-to-Hugo migrations, and SQL Server T-SQL quality."
   },
   "plugins": [
     {
@@ -16,6 +16,11 @@
       "name": "wp-to-hugo-migration",
       "source": "./plugins/wp-to-hugo-migration",
       "description": "Plan, clean up, and launch a WordPress-to-Hugo migration."
+    },
+    {
+      "name": "bad-habits",
+      "source": "./plugins/bad-habits",
+      "description": "Write and review correct, safe, maintainable T-SQL for Microsoft SQL Server."
     }
   ]
 }

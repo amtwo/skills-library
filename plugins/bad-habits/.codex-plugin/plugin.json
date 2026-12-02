@@ -1,0 +1,22 @@
+{
+  "name": "bad-habits",
+  "version": "0.1.0",
+  "description": "Write and review correct, safe, maintainable T-SQL for Microsoft SQL Server.",
+  "author": {
+    "name": "Andy Mallon"
+  },
+  "skills": "./skills",
+  "interface": {
+    "displayName": "SQL Server Code Quality",
+    "shortDescription": "Write and review better SQL Server T-SQL",
+    "longDescription": "Practical authoring and review skills for correct, safe, maintainable, and evidence-based T-SQL, with attributed reading from Aaron Bertrand's Bad Habits and Best Practices series.",
+    "developerName": "Andy Mallon",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Write maintainable T-SQL",
+      "Review SQL Server code for correctness and risk",
+      "Identify evidence-based performance concerns",
+      "Design concurrency-safe upserts"
+    ]
+  }
+}
