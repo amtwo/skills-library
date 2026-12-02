@@ -1,6 +1,6 @@
 # Related reading
 
-This skill is independently written and informed in part by Aaron Bertrand's *Bad Habits and Best Practices* material. Aaron and SQLBlog.org are the sources for the linked articles; inclusion does not imply endorsement.
+This skill's guidance is based on Aaron Bertrand's *Bad Habits and Best Practices* series, collected at [SQLBlog.org](https://sqlblog.org/bad-habits). The links below are his original writings used to create this skill. 
 
 - Aaron Bertrand, [Bad Habits: Avoiding NULLs](https://sqlblog.org/2021/10/21/bad-habits-avoiding-nulls).
 - Aaron Bertrand, [Bad Habits and Best Practices](https://sqlblog.org/bad-habits) (series index).
