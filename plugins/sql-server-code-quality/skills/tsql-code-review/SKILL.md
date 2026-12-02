@@ -5,7 +5,7 @@ description: Review Microsoft SQL Server T-SQL for concrete correctness, data-sa
 
 # T-SQL Code Review
 
-Use this skill when reviewing T-SQL, stored procedures, schema scripts, query plans, or SQL changes. Read `references/review-checklist.md` and consult `references/related-reading.md` for Aaron Bertrand's attributed articles that relate to the findings.
+Use this skill as the general entry point when reviewing T-SQL, stored procedures, schema scripts, query plans, or SQL changes. Read `references/review-checklist.md` and consult `references/related-reading.md` for Aaron Bertrand's attributed articles that relate to the findings. Route focused concerns to the relevant specialist: upserts/`MERGE`, date ranges, dynamic SQL, join cardinality, read isolation, NULL semantics, or counting.
 
 ## Review process
 

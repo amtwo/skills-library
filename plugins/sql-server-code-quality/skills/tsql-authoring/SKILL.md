@@ -5,7 +5,7 @@ description: Write or modify Transact-SQL for Microsoft SQL Server with attentio
 
 # T-SQL Authoring
 
-Use this skill when creating or changing T-SQL for Microsoft SQL Server. Before writing code, read `references/authoring-principles.md`. Use `references/related-reading.md` for Aaron Bertrand's attributed source articles relevant to the task.
+Use this skill as the general entry point when creating or changing T-SQL for Microsoft SQL Server. Before writing code, read `references/authoring-principles.md`. Use `references/related-reading.md` for Aaron Bertrand's attributed source articles relevant to the task. Route specialized topics to the focused skill: upserts/`MERGE`, date ranges, dynamic SQL, join cardinality, read isolation, NULL semantics, or counting.
 
 ## Establish context
 

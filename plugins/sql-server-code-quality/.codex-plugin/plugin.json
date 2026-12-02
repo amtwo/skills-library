@@ -15,7 +15,8 @@
     "capabilities": [
       "Write maintainable T-SQL",
       "Review SQL Server code for correctness and risk",
-      "Identify evidence-based performance concerns"
+      "Identify evidence-based performance concerns",
+      "Design concurrency-safe upserts"
     ]
   }
 }

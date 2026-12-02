@@ -11,5 +11,6 @@ This skill's guidance is informed by Aaron Bertrand's *Bad Habits and Best Pract
 - [Dynamic SQL](https://sqlblog.org/dynamic-sql) — when dynamic SQL is useful and how to parameterize values and protect identifiers.
 - [I'm Using NOLOCK; Is That Bad?](https://sqlblog.org/nolock) — why blanket dirty-read policies can compromise correctness.
 - [So, You Want to Use MERGE, Eh?](https://sqlblog.org/merge) — tradeoffs and further reading; do not treat the topic as a context-free style rule.
+- [Please Stop Using This UPSERT Anti-Pattern](https://sqlperformance.com/2020/09/locking/upsert-anti-pattern) — why an existence check followed by a write needs a concurrency strategy.
 
 For current syntax and engine behavior, prefer the target SQL Server version's official documentation. Useful starting points include Microsoft's documentation for [`sp_executesql`](https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-executesql-transact-sql), [table hints](https://learn.microsoft.com/en-us/sql/t-sql/queries/hints-transact-sql-table), and [`MERGE`](https://learn.microsoft.com/en-us/sql/t-sql/statements/merge-transact-sql).

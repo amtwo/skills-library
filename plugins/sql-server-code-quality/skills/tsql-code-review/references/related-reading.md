@@ -9,6 +9,7 @@ These references are by Aaron Bertrand and are collected as part of his *Bad Hab
 - [I'm Using NOLOCK; Is That Bad?](https://sqlblog.org/nolock) — tradeoffs, dirty reads, and alternatives to blanket hints.
 - [Dirty Reads, Permanent Damage](https://sqlblog.org/2026/08/24/dirty-reads-permanent-damage) — risks when unstable reads drive durable changes.
 - [So, You Want to Use MERGE, Eh?](https://sqlblog.org/merge) — author's concerns and further resources; compare them with current engine documentation and workload evidence.
+- [Please Stop Using This UPSERT Anti-Pattern](https://sqlperformance.com/2020/09/locking/upsert-anti-pattern) — concurrency hazards in common existence-check-first patterns and an alternative to evaluate.
 - [Dynamic SQL](https://sqlblog.org/dynamic-sql) — identify when dynamic SQL is appropriate and how to protect it.
 - [Counting More Efficiently](https://www.red-gate.com/simple-talk/databases/sql-server/t-sql-programming-sql-server/counting-more-efficiently/) — avoid guessing at query cost from a short expression; examine access paths and scale.
 
