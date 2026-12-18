@@ -23,6 +23,7 @@ Use this skill as the general entry point when reviewing T-SQL, stored procedure
 - Treat `NOLOCK` as a correctness concern when dirty or inconsistent reads matter, especially when reads drive durable writes or absence decisions. Do not promise that removing it will resolve blocking; investigate isolation settings and workload.
 - Do not recommend a blanket ban on `MERGE` or an automatic `HOLDLOCK`. Check the source/target uniqueness, concurrency requirements, trigger effects, SQL Server version, and current documentation.
 - Do not assume a deployment is safe because a script parses or a local test passes. Identify untested server versions, data distributions, concurrency, permissions, and environment assumptions.
+- When the code was copied from a web page, blog post, or document, treat typographic characters as likely publishing artifacts rather than author defects: an em or en dash where `--` belongs, curly quotes (“ ” ‘ ’) where straight quotes belong, and non-breaking spaces. Word processors and blog engines substitute these automatically. Note the substitution and the corrected characters once, and do not report the code as failing to compile or rate it as a high-severity defect on that basis alone.
 
 ## Finding format
 
